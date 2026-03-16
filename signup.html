@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign Up — Italia</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/flag.png" alt="Italian Flag">
+            <h1>Italia</h1>
+        </div>
+        <div class="nav-menu">
+            <a href="index.html">Home</a>
+            <div class="dropdown">
+                <a href="culture.html">Culture ▾</a>
+                <div class="dropdown-menu">
+                    <a href="arts.html">Arts</a>
+                    <a href="festivals.html">Festivals</a>
+                </div>
+            </div>
+            <a href="cuisine.html">Cuisine</a>
+            <div class="dropdown">
+                <a href="tourism.html">Tourism ▾</a>
+                <div class="dropdown-menu">
+                    <a href="tourism.html">Overview</a>
+                    <a href="east-italy.html">East Italy</a>
+                    <a href="west-italy.html">West Italy</a>
+                    <a href="north-italy.html">North Italy</a>
+                    <a href="south-italy.html">South Italy</a>
+                    <a href="islands.html">Islands</a>
+                    <a href="rome.html">Rome</a>
+                    <a href="venice.html">Venice</a>
+                    <a href="florence.html">Florence</a>
+                    <a href="milan.html">Milan</a>
+                    <a href="tuscany.html">Tuscany</a>
+                    <a href="amalfi-coast.html">Amalfi Coast</a>
+                </div>
+            </div>
+            <a href="economy.html">Economy</a>
+            <a href="travel-tips.html">Travel Tips</a>
+        </div>
+        <div class="nav-auth">
+            <a href="signin.html" class="btn-signin">Sign In</a>
+            <a href="signup.html" class="btn-signup">Sign Up</a>
+        </div>
+    </nav>
+    <div class="flag-stripe"></div>
+</header>
+
+<div class="auth-page">
+    <div class="auth-box" style="max-width:520px;">
+        <div class="auth-logo">
+            <img src="images/flag.png" alt="Italia">
+            <span>Italia</span>
+        </div>
+        <h1>Create Account</h1>
+        <p class="auth-subtitle">Join Italia and start planning your journey</p>
+
+        <div style="display:flex;gap:14px;">
+            <div class="form-group" style="flex:1;">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Kent">
+            </div>
+            <div class="form-group" style="flex:1;">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Gwapo">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="lowaylastimado@gmail.com">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="At least 8 characters">
+        </div>
+
+        <div class="form-group">
+            <label for="confirm">Confirm Password</label>
+            <input type="password" id="confirm" name="confirm" placeholder="Repeat your password">
+        </div>
+
+        <div class="form-group">
+            <label for="country">Country of Residence</label>
+            <select id="country" name="country">
+            </select>
+        </div>
+
+        <div style="margin-bottom:20px;">
+            <label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#555;cursor:pointer;line-height:1.5;">
+                <input type="checkbox" name="terms" style="margin-top:3px;flex-shrink:0;">
+                I agree to the <a href="#" style="color:var(--gold);">Terms of Service</a> and <a href="#" style="color:var(--gold);">Privacy Policy</a>
+            </label>
+        </div>
+
+        <div style="margin-bottom:20px;">
+            <label style="display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#555;cursor:pointer;line-height:1.5;">
+                <input type="checkbox" name="newsletter" style="margin-top:3px;flex-shrink:0;">
+                Subscribe to our newsletter for travel inspiration and Italy guides
+            </label>
+        </div>
+
+        <button type="button" class="btn-auth">Create Account</button>
+
+        <div class="form-divider">or sign up with</div>
+
+        <div style="display:flex;gap:10px;">
+            <button type="button" style="flex:1;padding:10px;border:1px solid var(--border);border-radius:2px;background:var(--white);font-family:'Cormorant Garamond',serif;font-size:14px;cursor:pointer;color:#555;">
+                Google
+            </button>
+            <button type="button" style="flex:1;padding:10px;border:1px solid var(--border);border-radius:2px;background:var(--white);font-family:'Cormorant Garamond',serif;font-size:14px;cursor:pointer;color:#555;">
+                Facebook
+            </button>
+        </div>
+
+        <p class="auth-switch">
+            Already have an account? <a href="signin.html">Sign in here</a>
+        </p>
+    </div>
+</div>
+
+<footer class="main-footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <div class="footer-logo">
+                <img src="images/flag.png" alt="Italian Flag">
+                <span>Italia</span>
+            </div>
+            <p>Your guide to the art, culture, cuisine, and landscapes of the Italian Republic.</p>
+        </div>
+ 
+        <div class="footer-links">
+            <div class="footer-col">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="tourism.html">Tourism Overview</a></li>
+                    <li><a href="culture.html">Culture</a></li>
+                    <li><a href="cuisine.html">Cuisine</a></li>
+                    <li><a href="economy.html">Economy</a></li>
+                    <li><a href="travel-tips.html">Travel Tips</a></li>
+                </ul>
+            </div>
+ 
+            <div class="footer-col">
+                <h4>Culture</h4>
+                <ul>
+                    <li><a href="arts.html">Arts</a></li>
+                    <li><a href="festivals.html">Festivals</a></li>
+                </ul>
+                <h4 style="margin-top:22px;">Regions</h4>
+                <ul>
+                    <li><a href="north-italy.html">North Italy</a></li>
+                    <li><a href="south-italy.html">South Italy</a></li>
+                    <li><a href="east-italy.html">East Italy</a></li>
+                    <li><a href="west-italy.html">West Italy</a></li>
+                    <li><a href="islands.html">Islands</a></li>
+                </ul>
+            </div>
+ 
+            <div class="footer-col">
+                <h4>Cities</h4>
+                <ul>
+                    <li><a href="rome.html">Rome</a></li>
+                    <li><a href="venice.html">Venice</a></li>
+                    <li><a href="florence.html">Florence</a></li>
+                    <li><a href="milan.html">Milan</a></li>
+                    <li><a href="tuscany.html">Tuscany</a></li>
+                    <li><a href="amalfi-coast.html">Amalfi Coast</a></li>
+                </ul>
+            </div>
+ 
+            <div class="footer-col">
+                <h4>Account</h4>
+                <ul>
+                    <li><a href="signin.html">Sign In</a></li>
+                    <li><a href="signup.html">Sign Up</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+ 
+    <div class="footer-bottom">
+        &copy; 2026 Kent B. Chavez &nbsp;|&nbsp; BSIS II-A Student, CTU Main &nbsp;|&nbsp; Web 1: Client Development
+    </div>
+</footer>
+
+</body>
+</html>
